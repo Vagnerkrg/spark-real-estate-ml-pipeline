@@ -79,3 +79,12 @@ pip install -r requirements.txt
 
 # Run notebook
 jupyter notebook 01_regressao.ipynb
+```
+
+---
+
+## 📂 Estrutura
+
+- `01_regressao.ipynb` — pipeline completo: ingestão, limpeza, feature engineering e modelagem com Spark MLlib
+- `dados/` — dados de imóveis utilizados no pipeline
+- `requirements.txt` — dependências do projeto
